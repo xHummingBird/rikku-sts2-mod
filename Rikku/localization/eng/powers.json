@@ -24,8 +24,8 @@
   "RIKKU-GILLIONAIRE_POWER.smartDescription": "At the end of combat, gain [gold]{Amount} Gold[/gold].",
 
   "RIKKU-STICKY_FINGERS_POWER.title": "Sticky Fingers",
-  "RIKKU-STICKY_FINGERS_POWER.description": "Whenever you [gold]Steal[/gold] from an enemy, deal 5 damage to it.",
-  "RIKKU-STICKY_FINGERS_POWER.smartDescription": "Whenever you [gold]Steal[/gold] from an enemy, deal {Amount} damage to it.",
+  "RIKKU-STICKY_FINGERS_POWER.description": "Whenever you [gold]Steal[/gold] from an enemy, deal 5 damage to ALL enemies.",
+  "RIKKU-STICKY_FINGERS_POWER.smartDescription": "Whenever you [gold]Steal[/gold] from an enemy, deal {Amount} damage to ALL enemies.",
 
   "RIKKU-DRIVE_BOOST_POWER.title": "Drive Boost",
   "RIKKU-DRIVE_BOOST_POWER.description": "At the start of each turn, gain 5 [gold]Overdrive[/gold].",

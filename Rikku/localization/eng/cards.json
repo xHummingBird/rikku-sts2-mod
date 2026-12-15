@@ -196,7 +196,7 @@
   "RIKKU-GILLIONAIRE.description": "At the end of combat, gain {GillionairePower:diff()} [gold]Gold[/gold].",
 
   "RIKKU-STICKY_FINGERS.title": "Sticky Fingers",
-  "RIKKU-STICKY_FINGERS.description": "Whenever you [gold]Steal[/gold] from an enemy, deal {StickyFingersPower:diff()} damage to it.",
+  "RIKKU-STICKY_FINGERS.description": "Whenever you [gold]Steal[/gold] from an enemy, deal {StickyFingersPower:diff()} damage to ALL enemies.",
 
   "RIKKU-DRIVE_BOOST.title": "Drive Boost",
   "RIKKU-DRIVE_BOOST.description": "At the start of each turn, gain {DriveBoostPower:diff()} [gold]Overdrive[/gold].",

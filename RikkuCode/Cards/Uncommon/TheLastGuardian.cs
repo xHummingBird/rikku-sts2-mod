@@ -32,14 +32,14 @@ public class TheLastGuardian() : RikkuCard(
         await PowerCmd.Apply<DexterityPower>(
             choiceContext,
             Owner.Creature,
-            DynamicVars["DexterityPower"].BaseValue,
+            DynamicVars.Dexterity.BaseValue,
             Owner.Creature,
             this);
     }
 
     protected override void OnUpgrade()
     {
-        DynamicVars["DexterityPower"]
+        DynamicVars.Dexterity
             .UpgradeValueBy(
                 1m);
     }

@@ -45,6 +45,9 @@ public abstract class StealRelicBase : RikkuRelic
         
         OverdriveManager.ResetOverdrive(Owner);
         
+        if (!LocalContext.IsMe(Owner.Creature))
+            return Task.CompletedTask;
+        
         BattleTheme.Play(
             RunManager.Instance.NetService.NetId,
             Owner.RunState.CurrentActIndex + 1,
