@@ -28,7 +28,12 @@ public static class BattleTheme
     private static AudioStreamPlayer? _gameOverPlayer;
 
     public static bool IsBattleThemeActive =>
-        _vanillaMusicMuted;
+        (_battlePlayer != null &&
+         GodotObject.IsInstanceValid(_battlePlayer)) ||
+        (_fanfarePlayer != null &&
+         GodotObject.IsInstanceValid(_fanfarePlayer)) ||
+        (_gameOverPlayer != null &&
+         GodotObject.IsInstanceValid(_gameOverPlayer));
 
     private static readonly string[] VictoryFanfare =
     [
@@ -134,11 +139,21 @@ public static class BattleTheme
                 "_proxy")
             .GetValue(controller) as Node;
 
-        proxy?.Call("stop_music");
+        if (proxy == null)
+            return;
+
+        proxy.Call("stop_music");
+
+        _vanillaMusicMuted = true;
     }
     
     public static void ResumeVanillaMusic()
     {
+        if (!_vanillaMusicMuted)
+            return;
+
+        _vanillaMusicMuted = false;
+
         var controller = NRunMusicController.Instance;
 
         if (controller == null)
@@ -155,7 +170,8 @@ public static class BattleTheme
                     "_currentTrack")
                 .GetValue(controller) as string;
 
-        proxy?.Call("stop_music");
+        if (proxy == null)
+            return;
 
         if (!string.IsNullOrEmpty(currentTrack))
         {
